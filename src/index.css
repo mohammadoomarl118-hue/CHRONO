@@ -1,0 +1,49 @@
+:root {
+  --ivory: #f4efe6;
+  --ivory-deep: #ebe3d6;
+  --brown: #5a4433;
+  --brown-soft: #8a7262;
+  --ink: #2b231d;
+  --silver: #a8a9ad;
+  --silver-light: #cfd0d3;
+
+  --serif: 'Cormorant Garamond', 'Times New Roman', serif;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  color-scheme: light;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--ivory);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(ellipse 70% 60% at 50% 48%, #fbf8f2 0%, var(--ivory) 55%, var(--ivory-deep) 100%);
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 1px solid var(--brown);
+  outline-offset: 4px;
+}
